@@ -1,0 +1,27 @@
+ID~Categories~Item~Supplier~Quantity~UnitPrice~Expire Date~Last Updated~Min Stock Level~Picture
+1~Medicine~Paracetamol 500mg~Pharmaniaga~5~2.50~2026-12-31~2025-08-29 23:55:10~50~0.png
+2~Medicine~Ibuprofen 400mg~Duopharma~120~3.75~2025-11-30~2025-08-29~40~2.png
+3~Medicine~Amoxicillin 500mg~Pharmaniaga~100~8.90~2025-08-31~2025-08-29 23:55:00~30~0.png
+4~Medicine~Salbutamol Inhaler~CCM Pharmaceuticals~20~12.50~2026-05-20~2025-09-09 21:35:45~20~4.png
+5~Medicine~Metformin 500mg~DKSH Malaysia~120~4.20~2026-09-15~2025-08-29~40~5.png
+6~Device~Glucose Monitor~Abbott Malaysia~60~95.00~2027-06-30~2025-08-29~15~6.png
+7~Device~Thermometer~Terumo Malaysia~80~25.00~2028-12-31~2025-08-29~20~7.png
+8~Device~Pulse Oximeter~Nipro Malaysia~10~65.00~2029-03-15~2025-09-01 04:23:16~15~0.png
+9~Device~Digital Scale~Omron Healthcare~20~120.00~2030-01-01~2025-08-29~5~9.png
+10~Equipment~Wheelchair~Sunrise Medical~15~450.00~2035-01-01~2025-08-29~5~10.png
+11~Equipment~Hospital Bed~Hill-Rom~8~2500.00~2040-01-01~2025-08-29~3~11.png
+13~Equipment~Inhaler Spacer~Zuellig Pharma Malaysia~80~22.00~2032-01-01~2025-08-29~20~13.png
+14~Equipment~IV Drip Stand~Medtronic Malaysia~30~180.00~2035-01-01~2025-08-29~10~14.png
+15~Consumables~Alcohol Swabs~CleanMed MY~250~1.25~2026-01-15~2025-08-28 21:07:56~120~15.png
+16~Medicine~Insulin Glargine~DKSH Malaysia~80~85.00~2025-09-20~2025-08-29~30~16.png
+17~Consumables~Surgical Face Mask~Top Glove Healthcare~450~0.35~2027-03-31~2025-08-29~320~17.png
+18~Consumables~Rapid Antigen Test Kit~Apex Healthcare~150~6.50~2025-09-03~2025-09-01 04:08:11~60~0.png
+19~Medicine~Vitamin C 500mg~Pharmaniaga~120~3.50~2026-08-30~2025-08-29~40~19.png
+20~Medicine~Azithromycin 250mg~CCM Pharmaceuticals~80~12.80~2025-12-15~2025-08-29~25~20.png
+21~Medicine~Multivitamin~Blackmores Malaysia~90~18.90~2026-07-31~2025-08-29~30~21.png
+22~Medicine~Omeprazole 20mg~Duopharma~40~6.70~2026-04-30~2025-09-09 20:54:39~30~22.png
+23~Medicine~Amlodipine 5mg~DKSH Malaysia~90~5.40~2026-11-20~2025-08-29~35~23.png
+24~Medicine~Atorvastatin 20mg~Pharmaniaga~80~15.20~2026-03-15~2025-08-29~25~24.png
+25~Medicine~Prednisolone 5mg~CCM Pharmaceuticals~70~8.60~2025-10-31~2025-08-29~20~25.png
+26~Medicine~Loratadine 10mg~Duopharma~90~4.30~2026-06-30~2025-08-29~30~26.png
+27~Medicine~Gliclazide 80mg~DKSH Malaysia~20~9.80~2026-02-28~2025-08-29~25~27.png

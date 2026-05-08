@@ -1,0 +1,6 @@
+PatientID~<html> REVIEW TEXT <html>~DATETIME
+1~<html> Fast emergency response and top-quality facilities. I was impressed with how quickly they diagnosed and treated my condition. <html>~2025-09-05 01:03:26
+4~<html> The doctors and nurses were incredibly caring and attentive. They explained every step of my treatment and made me feel safe throughout my stay. <html>~2025-08-07 11:30:50
+14~<html> The Diabetes Management healthcare program has completely changed my life. I've learned how to effectively manage my condition and have seen significant improvements in my health. <html>~2025-09-09 16:16:04
+5~<html> The cardiac rehabilitation program was excellent. The supervised exercises and nutrition guidance helped me recover much faster than I expected. <html>~2025-08-07 11:30:50
+7~<html> I appreciate the hospital's clean environment and friendly staff. The registration process was smooth, and the facilities are very well-maintained. <html>~2025-09-04 19:50:37

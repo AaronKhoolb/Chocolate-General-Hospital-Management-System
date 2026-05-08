@@ -1,0 +1,9 @@
+Bill_ID~Patient_ID~Patient_Name~Date~Description~Amount~Status~Due_Date~Payment_Date~Report_ID
+1~0~Default Patient~2025-09-01 10:30:00~Medical Consultation - Annual Health Checkup~150.00~Paid~2025-10-01~2025-09-02 14:20:00~9
+2~0~Default Patient~2025-09-05 15:45:00~Medical Treatment - Mild Headache~75.00~Paid~2025-10-05~2025-09-09 17:22:57~10
+3~0~Default Patient~2025-09-08 09:15:00~Follow-up Consultation~100.00~Paid~2025-10-08~2025-09-09 17:13:50~11
+4~1~Ng Jiunn Chyn~2025-09-01 11:00:00~Medical Treatment - Common Cold~120.00~Paid~2025-10-01~2025-09-03 16:30:00~1
+5~0~Default Patient~2025-09-15 14:00:00~Lab Work Follow-up~85.00~Pending~2025-10-15~~12
+6~0~Default Patient~2025-09-20 10:00:00~Leg Pain Consultation~95.00~Pending~2025-10-20~~13
+7~1~Ng Jiunn Chyn~2025-09-14 11:30:00~Down Syndrome Consultation~200.00~Pending~2025-10-14~~14
+8~2~Aminah binti Salleh~2025-09-16 10:15:00~Diabetes Management~175.00~Pending~2025-10-16~~15

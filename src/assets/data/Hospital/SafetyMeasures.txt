@@ -1,0 +1,9 @@
+SM1:
+Infection Control
+<html> Hand hygiene is essential. Please use hand sanitizer stations located throughout the hospital. Follow any additional precautions as directed by staff. </html>
+SM2:
+Mask Requirements
+<html> Masks may be required in certain areas of the hospital. Please follow posted signs and staff instructions regarding mask usage. </html>
+SM3:
+Visitor Screening
+<html> Visitors may be screened for symptoms upon entry. Those with symptoms of contagious illness will not be permitted to visit. </html>

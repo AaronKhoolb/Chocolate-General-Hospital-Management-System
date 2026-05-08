@@ -1,0 +1,12 @@
+Amenities 1:
+Cafeteria
+<html> Located on the ground floor<br> Open: 7:00 AM - 8:00 PM </html>
+Amenities 2:
+Coffee Shop
+<html> Located in the main lobby<br> Open: 6:30 AM - 7:00 PM </html>
+Amenities 3:
+Gift Shop
+<html> Located near the main entrance<br> Open: 9:00 AM - 6:00 PM </html>
+Amenities 4:
+Chapel
+<html> Located on the 2nd floor<br> Open 24 hours </html>

@@ -1,0 +1,9 @@
+Department~Morning Hours~Afternoon Hours~Evening Hours~Notes
+Cardiology~11:00 AM - 12:00 PM~—~6:00 PM - 7:00 PM~Max 2 visitors, 15 min per visit
+Neurology~12:00 PM - 2:00 PM~—~6:00 PM - 8:00 PM~Quiet environment required for recovery
+Orthopedics~12:00 PM - 2:00 PM~2:00 PM - 3:00 PM~6:00 PM - 8:00 PM~Max 3 visitors per patient
+Pediatrics~12:00 PM - 2:00 PM~—~6:00 PM - 8:00 PM~Children under 12 must be accompanied
+Surgery~11:00 AM - 12:00 PM~2:00 PM - 3:00 PM~6:00 PM - 7:00 PM~Visits allowed after doctor approval only
+General Wards~12:00 PM - 2:00 PM~2:00 PM - 4:00 PM~6:00 PM - 8:00 PM~Max 2 visitors per patient
+Private Rooms~12:00 PM - 2:00 PM~—~6:00 PM - 8:00 PM~Flexible visiting upon request
+Holiday Hours~—~—~—~Visiting may close early on public holidays

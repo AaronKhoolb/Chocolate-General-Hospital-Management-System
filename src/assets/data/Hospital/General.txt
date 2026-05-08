@@ -1,0 +1,20 @@
+Hospital Name:
+Chocolate General Hospital
+Slogan:
+Providing quality healthcare services with modern technology.
+Services & Doctor Description:
+Browse specialties and sample doctors.
+Visitor Information Description:
+Visiting hours, guidelines & safety.
+Health Programs Description: 
+Community checkups and wellness camps.
+Main Line:
++6011-1738 2732
+WhatsApp:
++6011-1738 2732
+Ambulance Service:
++6011-1738 2732
+Email:
+Chocolate@hospital.com
+Location:
+<html>666, Chocolate General Hospital, Jalan Shuai Bi, Pulau Pinang, Malaysia<html>

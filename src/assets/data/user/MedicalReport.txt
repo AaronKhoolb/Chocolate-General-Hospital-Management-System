@@ -1,0 +1,10 @@
+0~9~DR001~2025-09-01~Annual Health Checkup~None~Complete blood count, blood pressure check~All results within normal range~2025-12-01
+0~10~DR002~2025-09-05~Mild Headache~Headache, fatigue~Rest, hydration, paracetamol~Stress-related, advised to get more sleep~2025-09-12
+0~11~DR001~2025-09-08~Follow-up~Much improved~Continue current lifestyle~Patient responding well to treatment~2025-09-22
+1~1~DR001~2025-09-01~Common Cold~Cough, runny nose, fever~Rest, fluids, paracetamol~Patient advised to rest for 3 days~2025-09-08
+2~2~DR002~2025-09-02~Hypertension~Headache, dizziness~Blood pressure medication~Monitor blood pressure daily~2025-09-16
+1~3~DR001~2025-09-03~this is an edited report~Much better, slight cough~Continue rest~this is a note~2025-09-23
+4~6~DR002~2025-09-05~Diabetes Type 2~Frequent urination, excessive thirst, fatigue~Metformin 500mg twice daily, dietary changes~Patient advised on low carb diet and regular exercise~2025-09-19
+4~7~DR003~2025-09-07~Routine Checkup~None~Blood pressure check, weight monitoring~All vitals normal, continue current medication~2025-10-07
+4~8~DR002~2025-09-09~Diabetes Follow-up~Improved energy levels~Continue Metformin, blood sugar monitoring~Blood sugar levels improving, good compliance~2025-09-23
+6~12~DR001~2025-09-09~example~example1~example2~this is a note 2~2025-09-23
