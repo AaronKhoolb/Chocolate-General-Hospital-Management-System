@@ -6,7 +6,7 @@
 
 <p align="center">
   A Java desktop application built for managing hospital operations across multiple user roles.<br/>
-  Developed as a group diploma project applying Object-Oriented Programming principles.
+  Developed as a group diploma project applying Object-Oriented Programming principles. 
 </p>
 
 ---
